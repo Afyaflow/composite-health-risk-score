@@ -1,0 +1,621 @@
+[
+    {
+        "metric_id": "bmi",
+        "condition": "RANGE",
+        "points": -10,
+        "min_value": 0,
+        "max_value": 18.4
+    },
+    {
+        "metric_id": "bmi",
+        "condition": "RANGE",
+        "points": 15,
+        "min_value": 18.5,
+        "max_value": 24.9
+    },
+    {
+        "metric_id": "bmi",
+        "condition": "RANGE",
+        "points": -5,
+        "min_value": 25.0,
+        "max_value": 29.9
+    },
+    {
+        "metric_id": "bmi",
+        "condition": "RANGE",
+        "points": -20,
+        "min_value": 30.0,
+        "max_value": 34.9
+    },
+    {
+        "metric_id": "bmi",
+        "condition": "RANGE",
+        "points": -30,
+        "min_value": 35.0,
+        "max_value": 100
+    },
+    {
+        "metric_id": "systolic_bp",
+        "condition": "RANGE",
+        "points": 15,
+        "min_value": 0,
+        "max_value": 119
+    },
+    {
+        "metric_id": "systolic_bp",
+        "condition": "RANGE",
+        "points": 5,
+        "min_value": 120,
+        "max_value": 129
+    },
+    {
+        "metric_id": "systolic_bp",
+        "condition": "RANGE",
+        "points": -10,
+        "min_value": 130,
+        "max_value": 139
+    },
+    {
+        "metric_id": "systolic_bp",
+        "condition": "RANGE",
+        "points": -25,
+        "min_value": 140,
+        "max_value": 300
+    },
+    {
+        "metric_id": "diastolic_bp",
+        "condition": "RANGE",
+        "points": 10,
+        "min_value": 0,
+        "max_value": 79
+    },
+    {
+        "metric_id": "diastolic_bp",
+        "condition": "RANGE",
+        "points": -5,
+        "min_value": 80,
+        "max_value": 89
+    },
+    {
+        "metric_id": "diastolic_bp",
+        "condition": "RANGE",
+        "points": -15,
+        "min_value": 90,
+        "max_value": 200
+    },
+    {
+        "metric_id": "hba1c",
+        "condition": "RANGE",
+        "points": 20,
+        "min_value": 0,
+        "max_value": 5.6
+    },
+    {
+        "metric_id": "hba1c",
+        "condition": "RANGE",
+        "points": -10,
+        "min_value": 5.7,
+        "max_value": 6.4
+    },
+    {
+        "metric_id": "hba1c",
+        "condition": "RANGE",
+        "points": -40,
+        "min_value": 6.5,
+        "max_value": 20
+    },
+    {
+        "metric_id": "cholesterol_total",
+        "condition": "RANGE",
+        "points": 10,
+        "min_value": 0,
+        "max_value": 199
+    },
+    {
+        "metric_id": "cholesterol_total",
+        "condition": "RANGE",
+        "points": -5,
+        "min_value": 200,
+        "max_value": 239
+    },
+    {
+        "metric_id": "cholesterol_total",
+        "condition": "RANGE",
+        "points": -15,
+        "min_value": 240,
+        "max_value": 1000
+    },
+    {
+        "metric_id": "ldl",
+        "condition": "RANGE",
+        "points": 10,
+        "min_value": 0,
+        "max_value": 99
+    },
+    {
+        "metric_id": "ldl",
+        "condition": "RANGE",
+        "points": 5,
+        "min_value": 100,
+        "max_value": 129
+    },
+    {
+        "metric_id": "ldl",
+        "condition": "RANGE",
+        "points": -5,
+        "min_value": 130,
+        "max_value": 159
+    },
+    {
+        "metric_id": "ldl",
+        "condition": "RANGE",
+        "points": -15,
+        "min_value": 160,
+        "max_value": 1000
+    },
+    {
+        "metric_id": "hdl",
+        "condition": "RANGE",
+        "points": -10,
+        "min_value": 0,
+        "max_value": 39
+    },
+    {
+        "metric_id": "hdl",
+        "condition": "RANGE",
+        "points": 5,
+        "min_value": 40,
+        "max_value": 59
+    },
+    {
+        "metric_id": "hdl",
+        "condition": "RANGE",
+        "points": 15,
+        "min_value": 60,
+        "max_value": 200
+    },
+    {
+        "metric_id": "triglycerides",
+        "condition": "RANGE",
+        "points": 10,
+        "min_value": 0,
+        "max_value": 149
+    },
+    {
+        "metric_id": "triglycerides",
+        "condition": "RANGE",
+        "points": -5,
+        "min_value": 150,
+        "max_value": 199
+    },
+    {
+        "metric_id": "triglycerides",
+        "condition": "RANGE",
+        "points": -15,
+        "min_value": 200,
+        "max_value": 2000
+    },
+    {
+        "metric_id": "egfr",
+        "condition": "RANGE",
+        "points": 10,
+        "min_value": 90,
+        "max_value": 200
+    },
+    {
+        "metric_id": "egfr",
+        "condition": "RANGE",
+        "points": -5,
+        "min_value": 60,
+        "max_value": 89
+    },
+    {
+        "metric_id": "egfr",
+        "condition": "RANGE",
+        "points": -25,
+        "min_value": 0,
+        "max_value": 59
+    },
+    {
+        "metric_id": "diagnosis_diabetes",
+        "condition": "EQUAL",
+        "points": -50,
+        "value": "Yes"
+    },
+    {
+        "metric_id": "diagnosis_diabetes",
+        "condition": "EQUAL",
+        "points": 0,
+        "value": "No"
+    },
+    {
+        "metric_id": "diagnosis_htn",
+        "condition": "EQUAL",
+        "points": -30,
+        "value": "Yes"
+    },
+    {
+        "metric_id": "diagnosis_htn",
+        "condition": "EQUAL",
+        "points": 0,
+        "value": "No"
+    },
+    {
+        "metric_id": "diagnosis_respiratory",
+        "condition": "EQUAL",
+        "points": -20,
+        "value": "Yes"
+    },
+    {
+        "metric_id": "diagnosis_respiratory",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "No"
+    },
+    {
+        "metric_id": "phq9",
+        "condition": "RANGE",
+        "points": 15,
+        "min_value": 0,
+        "max_value": 4
+    },
+    {
+        "metric_id": "phq9",
+        "condition": "RANGE",
+        "points": 5,
+        "min_value": 5,
+        "max_value": 9
+    },
+    {
+        "metric_id": "phq9",
+        "condition": "RANGE",
+        "points": -5,
+        "min_value": 10,
+        "max_value": 14
+    },
+    {
+        "metric_id": "phq9",
+        "condition": "RANGE",
+        "points": -20,
+        "min_value": 15,
+        "max_value": 19
+    },
+    {
+        "metric_id": "phq9",
+        "condition": "RANGE",
+        "points": -35,
+        "min_value": 20,
+        "max_value": 27
+    },
+    {
+        "metric_id": "gad7",
+        "condition": "RANGE",
+        "points": 15,
+        "min_value": 0,
+        "max_value": 4
+    },
+    {
+        "metric_id": "gad7",
+        "condition": "RANGE",
+        "points": 5,
+        "min_value": 5,
+        "max_value": 9
+    },
+    {
+        "metric_id": "gad7",
+        "condition": "RANGE",
+        "points": -5,
+        "min_value": 10,
+        "max_value": 14
+    },
+    {
+        "metric_id": "gad7",
+        "condition": "RANGE",
+        "points": -20,
+        "min_value": 15,
+        "max_value": 21
+    },
+    {
+        "metric_id": "pss_stress",
+        "condition": "RANGE",
+        "points": 10,
+        "min_value": 0,
+        "max_value": 13
+    },
+    {
+        "metric_id": "pss_stress",
+        "condition": "RANGE",
+        "points": 0,
+        "min_value": 14,
+        "max_value": 26
+    },
+    {
+        "metric_id": "pss_stress",
+        "condition": "RANGE",
+        "points": -15,
+        "min_value": 27,
+        "max_value": 40
+    },
+    {
+        "metric_id": "sleep_quality",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "Good"
+    },
+    {
+        "metric_id": "sleep_quality",
+        "condition": "EQUAL",
+        "points": -5,
+        "value": "Fair"
+    },
+    {
+        "metric_id": "sleep_quality",
+        "condition": "EQUAL",
+        "points": -15,
+        "value": "Poor"
+    },
+    {
+        "metric_id": "smoking",
+        "condition": "EQUAL",
+        "points": 25,
+        "value": "Never"
+    },
+    {
+        "metric_id": "smoking",
+        "condition": "EQUAL",
+        "points": 20,
+        "value": "Former >5y"
+    },
+    {
+        "metric_id": "smoking",
+        "condition": "EQUAL",
+        "points": 15,
+        "value": "Former <5y"
+    },
+    {
+        "metric_id": "smoking",
+        "condition": "EQUAL",
+        "points": -40,
+        "value": "Current"
+    },
+    {
+        "metric_id": "alcohol",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "None"
+    },
+    {
+        "metric_id": "alcohol",
+        "condition": "EQUAL",
+        "points": 0,
+        "value": "Moderate"
+    },
+    {
+        "metric_id": "alcohol",
+        "condition": "EQUAL",
+        "points": -25,
+        "value": "High"
+    },
+    {
+        "metric_id": "substance_use",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "None"
+    },
+    {
+        "metric_id": "substance_use",
+        "condition": "EQUAL",
+        "points": 5,
+        "value": "Past"
+    },
+    {
+        "metric_id": "substance_use",
+        "condition": "EQUAL",
+        "points": -30,
+        "value": "Current"
+    },
+    {
+        "metric_id": "physical_activity",
+        "condition": "EQUAL",
+        "points": 15,
+        "value": "High"
+    },
+    {
+        "metric_id": "physical_activity",
+        "condition": "EQUAL",
+        "points": -5,
+        "value": "Moderate"
+    },
+    {
+        "metric_id": "physical_activity",
+        "condition": "EQUAL",
+        "points": -20,
+        "value": "Low"
+    },
+    {
+        "metric_id": "diet_quality",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "High"
+    },
+    {
+        "metric_id": "diet_quality",
+        "condition": "EQUAL",
+        "points": 0,
+        "value": "Moderate"
+    },
+    {
+        "metric_id": "diet_quality",
+        "condition": "EQUAL",
+        "points": -15,
+        "value": "Low"
+    },
+    {
+        "metric_id": "fruit_veg",
+        "condition": "EQUAL",
+        "points": 5,
+        "value": "5+"
+    },
+    {
+        "metric_id": "fruit_veg",
+        "condition": "EQUAL",
+        "points": 0,
+        "value": "3-4"
+    },
+    {
+        "metric_id": "fruit_veg",
+        "condition": "EQUAL",
+        "points": -5,
+        "value": "<3"
+    },
+    {
+        "metric_id": "mammogram",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "Up-to-date"
+    },
+    {
+        "metric_id": "mammogram",
+        "condition": "EQUAL",
+        "points": -15,
+        "value": "Overdue"
+    },
+    {
+        "metric_id": "colonoscopy",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "Up-to-date"
+    },
+    {
+        "metric_id": "colonoscopy",
+        "condition": "EQUAL",
+        "points": -15,
+        "value": "Overdue"
+    },
+    {
+        "metric_id": "cervical_screen",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "Up-to-date"
+    },
+    {
+        "metric_id": "cervical_screen",
+        "condition": "EQUAL",
+        "points": -15,
+        "value": "Overdue"
+    },
+    {
+        "metric_id": "vaccines",
+        "condition": "EQUAL",
+        "points": 5,
+        "value": "Up-to-date"
+    },
+    {
+        "metric_id": "vaccines",
+        "condition": "EQUAL",
+        "points": -5,
+        "value": "Not Up-to-date"
+    },
+    {
+        "metric_id": "dental_visit",
+        "condition": "EQUAL",
+        "points": 5,
+        "value": "Yes"
+    },
+    {
+        "metric_id": "dental_visit",
+        "condition": "EQUAL",
+        "points": -5,
+        "value": "No"
+    },
+    {
+        "metric_id": "social_support",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "Strong"
+    },
+    {
+        "metric_id": "social_support",
+        "condition": "EQUAL",
+        "points": 5,
+        "value": "Moderate"
+    },
+    {
+        "metric_id": "social_support",
+        "condition": "EQUAL",
+        "points": -10,
+        "value": "Weak"
+    },
+    {
+        "metric_id": "isolation_risk",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "Low"
+    },
+    {
+        "metric_id": "isolation_risk",
+        "condition": "EQUAL",
+        "points": -5,
+        "value": "Moderate"
+    },
+    {
+        "metric_id": "isolation_risk",
+        "condition": "EQUAL",
+        "points": -15,
+        "value": "High"
+    },
+    {
+        "metric_id": "housing_stability",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "Stable"
+    },
+    {
+        "metric_id": "housing_stability",
+        "condition": "EQUAL",
+        "points": -15,
+        "value": "Unstable"
+    },
+    {
+        "metric_id": "food_security",
+        "condition": "EQUAL",
+        "points": 10,
+        "value": "Secure"
+    },
+    {
+        "metric_id": "food_security",
+        "condition": "EQUAL",
+        "points": -10,
+        "value": "Insecure"
+    },
+    {
+        "metric_id": "transportation",
+        "condition": "EQUAL",
+        "points": 5,
+        "value": "Reliable"
+    },
+    {
+        "metric_id": "transportation",
+        "condition": "EQUAL",
+        "points": -5,
+        "value": "Unreliable"
+    },
+    {
+        "metric_id": "education",
+        "condition": "EQUAL",
+        "points": 5,
+        "value": "High"
+    },
+    {
+        "metric_id": "education",
+        "condition": "EQUAL",
+        "points": 0,
+        "value": "Low"
+    },
+    {
+        "metric_id": "education",
+        "condition": "EQUAL",
+        "points": -5,
+        "value": "Unemployed"
+    }
+]

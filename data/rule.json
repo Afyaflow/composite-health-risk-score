@@ -1,0 +1,266 @@
+[
+    {
+        "id": "bmi",
+        "domain_id": "physical",
+        "name": "Body Mass Index",
+        "min_points": -30,
+        "max_points": 15,
+        "is_mandatory": false
+    },
+    {
+        "id": "systolic_bp",
+        "domain_id": "physical",
+        "name": "Systolic BP",
+        "min_points": -25,
+        "max_points": 15,
+        "is_mandatory": false
+    },
+    {
+        "id": "diastolic_bp",
+        "domain_id": "physical",
+        "name": "Diastolic BP",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "hba1c",
+        "domain_id": "physical",
+        "name": "HbA1c",
+        "min_points": -40,
+        "max_points": 20,
+        "is_mandatory": false
+    },
+    {
+        "id": "cholesterol_total",
+        "domain_id": "physical",
+        "name": "Total Cholesterol",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "ldl",
+        "domain_id": "physical",
+        "name": "LDL Cholesterol",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "hdl",
+        "domain_id": "physical",
+        "name": "HDL Cholesterol",
+        "min_points": -10,
+        "max_points": 15,
+        "is_mandatory": false
+    },
+    {
+        "id": "triglycerides",
+        "domain_id": "physical",
+        "name": "Triglycerides",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "egfr",
+        "domain_id": "physical",
+        "name": "eGFR (Kidney)",
+        "min_points": -25,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "diagnosis_diabetes",
+        "domain_id": "physical",
+        "name": "Diabetes Diagnosis",
+        "min_points": -50,
+        "max_points": 0,
+        "is_mandatory": false
+    },
+    {
+        "id": "diagnosis_htn",
+        "domain_id": "physical",
+        "name": "Hypertension Diagnosis",
+        "min_points": -30,
+        "max_points": 0,
+        "is_mandatory": false
+    },
+    {
+        "id": "diagnosis_respiratory",
+        "domain_id": "physical",
+        "name": "Asthma/COPD Diagnosis",
+        "min_points": -20,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "phq9",
+        "domain_id": "mental",
+        "name": "PHQ-9 Depression",
+        "min_points": -35,
+        "max_points": 15,
+        "is_mandatory": false
+    },
+    {
+        "id": "gad7",
+        "domain_id": "mental",
+        "name": "GAD-7 Anxiety",
+        "min_points": -20,
+        "max_points": 15,
+        "is_mandatory": false
+    },
+    {
+        "id": "pss_stress",
+        "domain_id": "mental",
+        "name": "Perceived Stress",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "sleep_quality",
+        "domain_id": "mental",
+        "name": "Sleep Quality",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "smoking",
+        "domain_id": "lifestyle",
+        "name": "Smoking Status",
+        "min_points": -40,
+        "max_points": 25,
+        "is_mandatory": false
+    },
+    {
+        "id": "alcohol",
+        "domain_id": "lifestyle",
+        "name": "Alcohol Use",
+        "min_points": -25,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "substance_use",
+        "domain_id": "lifestyle",
+        "name": "Substance Use",
+        "min_points": -30,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "physical_activity",
+        "domain_id": "lifestyle",
+        "name": "Physical Activity",
+        "min_points": -20,
+        "max_points": 15,
+        "is_mandatory": false
+    },
+    {
+        "id": "diet_quality",
+        "domain_id": "lifestyle",
+        "name": "Diet Quality",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "fruit_veg",
+        "domain_id": "lifestyle",
+        "name": "Fruit/Veg Intake",
+        "min_points": -5,
+        "max_points": 5,
+        "is_mandatory": false
+    },
+    {
+        "id": "mammogram",
+        "domain_id": "preventive",
+        "name": "Mammogram",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "colonoscopy",
+        "domain_id": "preventive",
+        "name": "Colonoscopy",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "cervical_screen",
+        "domain_id": "preventive",
+        "name": "Cervical Screen",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "vaccines",
+        "domain_id": "preventive",
+        "name": "Vaccinations",
+        "min_points": -5,
+        "max_points": 5,
+        "is_mandatory": false
+    },
+    {
+        "id": "dental_visit",
+        "domain_id": "preventive",
+        "name": "Dental Visit",
+        "min_points": -5,
+        "max_points": 5,
+        "is_mandatory": false
+    },
+    {
+        "id": "social_support",
+        "domain_id": "social",
+        "name": "Social Support",
+        "min_points": -10,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "isolation_risk",
+        "domain_id": "social",
+        "name": "Isolation Risk",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "housing_stability",
+        "domain_id": "social",
+        "name": "Housing Stability",
+        "min_points": -15,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "food_security",
+        "domain_id": "social",
+        "name": "Food Security",
+        "min_points": -10,
+        "max_points": 10,
+        "is_mandatory": false
+    },
+    {
+        "id": "transportation",
+        "domain_id": "social",
+        "name": "Transportation",
+        "min_points": -5,
+        "max_points": 5,
+        "is_mandatory": false
+    },
+    {
+        "id": "education",
+        "domain_id": "social",
+        "name": "Education / Employment",
+        "min_points": -5,
+        "max_points": 5,
+        "is_mandatory": false
+    }
+]

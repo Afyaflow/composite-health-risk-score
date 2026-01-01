@@ -1,0 +1,68 @@
+[
+    {
+        "id": "model_general",
+        "name": "General Wellness",
+        "domain_weights": {
+            "physical": 0.30,
+            "mental": 0.25,
+            "lifestyle": 0.20,
+            "social": 0.15,
+            "preventive": 0.10
+        }
+    },
+    {
+        "id": "model_physical",
+        "name": "Physical Focus",
+        "domain_weights": {
+            "physical": 0.70,
+            "mental": 0.05,
+            "lifestyle": 0.15,
+            "social": 0.05,
+            "preventive": 0.05
+        }
+    },
+    {
+        "id": "model_mental",
+        "name": "Mental Health Focus",
+        "domain_weights": {
+            "physical": 0.10,
+            "mental": 0.70,
+            "lifestyle": 0.05,
+            "social": 0.15,
+            "preventive": 0.00
+        }
+    },
+    {
+        "id": "model_social",
+        "name": "Social Determinants",
+        "domain_weights": {
+            "physical": 0.05,
+            "mental": 0.15,
+            "lifestyle": 0.10,
+            "social": 0.70,
+            "preventive": 0.00
+        }
+    },
+    {
+        "id": "model_lifestyle",
+        "name": "Lifestyle & Behavior",
+        "domain_weights": {
+            "physical": 0.20,
+            "mental": 0.10,
+            "lifestyle": 0.60,
+            "social": 0.05,
+            "preventive": 0.05
+        }
+    },
+    {
+        "id": "model_preventive",
+        "name": "Preventive Care",
+        "domain_weights": {
+            "physical": 0.10,
+            "mental": 0.00,
+            "lifestyle": 0.10,
+            "social": 0.05,
+            "preventive": 0.75
+        }
+    }
+]
